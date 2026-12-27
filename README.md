@@ -1,7 +1,9 @@
 <!-- SPDX-License-Identifier: MIT -->
 # MyCPU + CFU: An Integrated ML Acceleration SoC
 
-Term project for Computer Architecture 2026, National Cheng Kung University.
+**Author:** Keira Supharada J. ([@mato8q](https://github.com/mato8q))<br>
+**Course:** Computer Architecture 2026, National Cheng Kung University<br>
+**Project specification:** [An Integrated ML Acceleration SoC from MyCPU and CFU Playground](https://hackmd.io/@sysprog/BkY4GU4xQl)
 
 This project connects a Custom Function Unit (CFU) from
 [CFU Playground](https://github.com/google/CFU-Playground) to my five-stage RISC-V processor, so that
