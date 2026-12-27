@@ -1,17 +1,18 @@
 <!-- SPDX-License-Identifier: MIT -->
 # MyCPU + CFU: An Integrated ML Acceleration SoC
 
-**Author:** Keira Supharada J. ([@mato8q](https://github.com/mato8q))<br>
+**Contributor:** Keira Supharada J. ([@mato8q](https://github.com/mato8q))<br>
 **Course:** Computer Architecture 2026, National Cheng Kung University<br>
-**Project specification:** [An Integrated ML Acceleration SoC from MyCPU and CFU Playground](https://hackmd.io/@sysprog/BkY4GU4xQl)
+**Project page:** [An Integrated ML Acceleration SoC from MyCPU and CFU Playground](https://hackmd.io/@sysprog/BkY4GU4xQl)
 
-This project connects a Custom Function Unit (CFU) from
-[CFU Playground](https://github.com/google/CFU-Playground) to my five-stage RISC-V processor, so that
-a machine learning model runs faster on it. The model is keyword spotting: it listens to a short
-sound and says which word it heard.
+In this project, I connect a small hardware accelerator, called a Custom Function Unit (CFU), to the
+five-stage RISC-V CPU I worked on in Lab 3. The CFU comes from
+[CFU Playground](https://github.com/google/CFU-Playground).
 
-The work is to connect the two, run the model, and show two things: the output does not change, and
-the inference takes fewer cycles.
+The goal is to make a machine learning model run faster. The model does keyword spotting: it listens
+to a short sound and tells which word it heard. I then check two things: the answers stay the same,
+and the model needs fewer clock cycles.
+
 
 ## How It Works
 
